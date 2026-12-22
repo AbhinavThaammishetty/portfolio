@@ -560,16 +560,6 @@ button {
   color: var(--text-muted);
 }
 
-.panel-badge {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 600;
-  color: var(--accent);
-  background: var(--accent-soft);
-  padding: 2px 7px;
-  border-radius: 999px;
-}
-
 .snapshot-list {
   margin: 0;
   display: grid;
