@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thaammishetty Abhinav — Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Thaammishetty Abhinav, B.Tech CSE (Data Science) student skilled in Python, SQL, data analysis and visualization."
+  >
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23060d1b'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%232dd4bf' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-size='26' font-weight='700' fill='%232dd4bf'%3ETA%3C/text%3E%3C/svg%3E"
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("portfolio-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+    } catch {}
+  </script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" id="brand-link" aria-label="Home">
+        <span class="brand-mark" id="brand-mark">TA</span>
+        <span class="brand-name" id="brand-name"></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active">Home</a>
+        <a href="#highlights" class="nav-link">Highlights</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#case-studies" class="nav-link">Case Studies</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">☀</span>
+        </button>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="section hero-section">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-main">
+            <p class="eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>PORTFOLIO DASHBOARD</span>
+            </p>
+            <h1 class="hero-name" id="hero-name"></h1>
+            <p class="hero-title" id="hero-title"></p>
+            <p class="hero-focus">
+              <span class="hero-focus-label">FOCUS:</span>
+              <span class="typing-text mono" id="typing-text">Data Analytics</span>
+              <span class="typing-cursor" aria-hidden="true">|</span>
+            </p>
+            <p class="hero-summary" id="hero-summary"></p>
+
+            <div class="hero-actions">
+              <a href="#case-studies" class="btn btn-primary">View Projects</a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+              <a href="resume.pdf" class="btn btn-secondary" download>Download Resume</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="Profile overview">
+            <div class="panel-header">
+              <span class="panel-label">PROFILE SNAPSHOT</span>
+              <span class="panel-badge">LIVE</span>
+            </div>
+            <dl class="snapshot-list" id="hero-snapshot"></dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section id="highlights" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">01 / OVERVIEW</p>
+          <h2 class="section-title">Highlights</h2>
+          <p class="section-subtitle">Key academic and portfolio metrics compiled directly from my profile.</p>
+        </div>
+        <div class="grid highlights-grid" id="highlights-grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <p class="section-kicker">02 / STACK</p>
+            <h2 class="section-title">Skills</h2>
+            <p class="section-subtitle">Grouped by domain. Highlighted tags also appear in Case Studies.</p>
+          </div>
+          <div class="legend-chip">
+            <span class="legend-dot" aria-hidden="true"></span>
+            <span>Used in Case Studies</span>
+          </div>
+        </div>
+        <div class="skills-controls">
+          <div class="filter-bar" id="skills-filters" role="group" aria-label="Filter skills by category"></div>
+          <div class="search-wrap">
+            <input
+              type="search"
+              id="skills-search"
+              class="skills-search"
+              placeholder="Search skills..."
+              aria-label="Search skills"
+              autocomplete="off"
+            >
+          </div>
+        </div>
+        <div class="grid skills-grid" id="skills-grid"></div>
+        <p class="empty-state" id="skills-empty" role="status" hidden>No matching skills</p>
+      </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section id="case-studies" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">03 / WORK</p>
+          <h2 class="section-title">Case Studies</h2>
+          <p class="section-subtitle">Selected project work, responsibilities, and technical stack.</p>
+        </div>
+        <div class="grid projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">04 / BACKGROUND</p>
+          <h2 class="section-title">Experience</h2>
+          <p class="section-subtitle">Internship training and academic timeline.</p>
+        </div>
+        <div class="experience-layout">
+          <div class="experience-group">
+            <h3 class="group-heading">
+              <span>Internship</span>
+              <span class="group-count mono" id="internship-count"></span>
+            </h3>
+            <div class="stack" id="internships-list"></div>
+          </div>
+
+          <div class="experience-group">
+            <h3 class="group-heading">
+              <span>Education</span>
+              <span class="group-count mono" id="education-count"></span>
+            </h3>
+            <div class="stack" id="education-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">05 / CREDENTIALS</p>
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-subtitle">Completed courses, assessments, and job simulations.</p>
+        </div>
+        <div class="grid certifications-grid" id="certifications-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-last">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">06 / CONNECT</p>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">Reach out via email or connect on GitHub and LinkedIn.</p>
+        </div>
+        <div class="grid contact-grid" id="contact-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" id="footer-copy"></p>
+      <a href="#home" class="footer-top mono">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <!-- Case Study Detail Modal -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div>
+          <div class="modal-badges" id="modal-badges"></div>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button
+          type="button"
+          class="modal-close"
+          id="modal-close"
+          aria-label="Close project details"
+        >
+          ×
+        </button>
+      </div>
+
+      <div class="modal-body" id="modal-body"></div>
+
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    ↑
+  </button>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
