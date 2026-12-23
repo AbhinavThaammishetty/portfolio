@@ -124,7 +124,7 @@ const portfolioData = {
         "Supertest",
       ],
       role: "Mainly back end: patient registration, JWT login, auth middleware, role-based redirects and their pages; admin creation of doctor accounts (API and form); daily slot availability for doctors; APIs for consultation records, prescriptions, in-app notifications, dashboard statistics and audit logging; automated tests.",
-      note: "Built with AI-assisted development in Google Antigravity.",
+      note: "Built with AI-assisted development in Google gemini.",
       codeUrl: "https://github.com/Puli-Abhinav/mediconnect",
     },
   ],
